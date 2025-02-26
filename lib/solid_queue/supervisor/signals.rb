@@ -35,6 +35,7 @@ module SolidQueue
         end
 
         def handle_signal(signal)
+          puts "SIGNAL: #{signal}"
           case signal
           when :TERM, :INT
             stop
